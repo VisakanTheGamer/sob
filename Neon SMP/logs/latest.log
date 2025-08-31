@@ -1,0 +1,53 @@
+[16:25:29] [main/INFO]: Loading Minecraft 1.21.8 with Fabric Loader 0.17.2
+[16:25:29] [main/INFO]: Loading 12 mods:
+	- fabricloader 0.17.2
+	   \-- mixinextras 0.5.0
+	- java 22
+	- minecraft 1.21.8
+	- skinrestorer 2.4.3+1.21.6-fabric
+	   \-- org_mineskin_java-client 3.0.6-SNAPSHOT
+	- voicechat 1.21.8-2.5.35
+	   |-- fabric-api-base 0.4.64+9ec45cd8f3
+	   |-- fabric-command-api-v2 2.2.53+946bf4c3f3
+	   |-- fabric-key-binding-api-v1 1.0.65+946bf4c3f3
+	   |-- fabric-lifecycle-events-v1 2.6.3+db4dfd85f3
+	   |-- fabric-networking-api-v1 5.0.1+946bf4c3f3
+	   |-- fabric-rendering-v1 12.4.0+e8d43c76f3
+	   \-- fabric-resource-loader-v0 3.1.11+946bf4c3f3
+[16:25:30] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/Asus/Desktop/Neon%20SMP/libraries/net/fabricmc/sponge-mixin/0.16.3+mixin.0.8.7/sponge-mixin-0.16.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[16:25:30] [main/INFO]: Compatibility level set to JAVA_21
+[16:25:36] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[16:26:02] [main/WARN]: fabric-api is not loaded, SkinShuffle compatibility will not be available
+[16:26:02] [main/INFO]: [voicechat] Compatibility version 18
+[16:26:03] [main/INFO]: [voicechat] Loading plugins
+[16:26:03] [main/INFO]: [voicechat] Loaded 0 plugin(s)
+[16:26:03] [main/INFO]: [voicechat] Initializing plugins
+[16:26:03] [main/INFO]: [voicechat] Initialized 0 plugin(s)
+[16:26:03] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[16:26:08] [main/INFO]: Loaded 1407 recipes
+[16:26:08] [main/INFO]: Loaded 1520 advancements
+[16:26:08] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[16:26:08] [Server thread/INFO]: Loading properties
+[16:26:08] [Server thread/INFO]: Default game type: SURVIVAL
+[16:26:08] [Server thread/INFO]: Generating keypair
+[16:26:09] [Server thread/INFO]: Starting Minecraft server on *:25565
+[16:26:09] [Server thread/INFO]: Using default channel type
+[16:26:09] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:26:09] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[16:26:09] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:26:09] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[16:26:10] [Server thread/INFO]: Preparing level "world"
+[16:26:11] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[16:26:14] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[16:26:14] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[16:26:14] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[16:26:14] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[16:26:14] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[16:26:14] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[16:26:14] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[16:26:14] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[16:26:15] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[16:26:15] [Server thread/INFO]: Time elapsed: 4257 ms
+[16:26:15] [Server thread/INFO]: Done (5.337s)! For help, type "help"
+[16:26:15] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[16:26:15] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454
